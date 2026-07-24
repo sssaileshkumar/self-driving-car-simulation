@@ -4,7 +4,7 @@ Self driving car simulation using artificial neural network and genetic algoritt
 Overview
 This project demonstrates an evolutionary AI system in which a population of autonomous cars learns to drive on a predefined track using:
 
-1) Sensor-based navigation (5 distance sensors)
+1) Sensor-based navigation (9 distance sensors)
 2) Neural network decision-making (simple weight matrices)
 3) Genetic algorithm evolution (selection, crossover, and mutation)
 
